@@ -4,7 +4,7 @@ NGSPERL : A semi-automated framework for large scale next generation sequencing 
 * [Download and install](#download)
 * [Framework](#framework)
 * [Quick Start](#example)
-* [Modules](#module)
+* [Modules](module)
 
 <a name="Introduction"/>
 # Introduction #
