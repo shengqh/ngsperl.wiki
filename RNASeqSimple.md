@@ -1,4 +1,4 @@
-First of all, we need to define library
+First of all, we need to import libraries
 ```
 #!/usr/bin/perl
 use strict;
