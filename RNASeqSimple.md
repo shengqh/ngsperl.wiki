@@ -115,4 +115,4 @@ performRNASeq($def);
 1;
 ```
 
-You should find the scripts generated inside of your target folder.
+You should find the scripts generated inside of your target folder. The whole scripts can be downloaded from [simple](https://github.com/shengqh/ngsperl/blob/master/examples/pipeline_rnaseq_simple.pl)
