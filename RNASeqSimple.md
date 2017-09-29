@@ -108,7 +108,6 @@ Perform enrichment analysis using WebGestalt, organism should be one of: "athali
 ```
   perform_webgestalt => 1,
   webgestalt_organism => "hsapiens", 
-  #organism should be: "athaliana" "btaurus"       "celegans"      "cfamiliaris"   "drerio"  "sscrofa"       "dmelanogaster" "ggallus"       "hsapiens"      "mmusculus"  "rnorvegicus"   "scerevisiae" 
 ```
 
 Now close the definition
