@@ -103,7 +103,7 @@ Comparison information, in each comparison, the first one is control. For exampl
   },
 ```
 
-Perform WebGestalt annotation
+Perform enrichment analysis using WebGestalt, organism should be one of: "athaliana" "btaurus" "celegans"      "cfamiliaris" "drerio" "sscrofa" "dmelanogaster" "ggallus" "hsapiens" "mmusculus" "rnorvegicus" "scerevisiae"
 
 ```
   perform_webgestalt => 1,
