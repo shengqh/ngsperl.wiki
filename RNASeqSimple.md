@@ -103,6 +103,14 @@ Comparison information, in each comparison, the first one is control. For exampl
   },
 ```
 
+Perform WebGestalt annotation
+
+```
+  perform_webgestalt => 1,
+  webgestalt_organism => "hsapiens", 
+  #organism should be: "athaliana" "btaurus"       "celegans"      "cfamiliaris"   "drerio"  "sscrofa"       "dmelanogaster" "ggallus"       "hsapiens"      "mmusculus"  "rnorvegicus"   "scerevisiae" 
+```
+
 Now close the definition
 ```
 };
