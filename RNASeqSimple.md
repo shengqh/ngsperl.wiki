@@ -110,6 +110,11 @@ Perform enrichment analysis using WebGestalt, organism should be one of: "athali
   webgestalt_organism => "hsapiens", 
 ```
 
+finally, perform multiqc:
+```
+  perform_multiqc => 1,
+```
+
 Now close the definition
 ```
 };
